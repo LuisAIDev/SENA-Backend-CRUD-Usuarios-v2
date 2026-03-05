@@ -1,4 +1,4 @@
-# CRUD de Usuarios - Evidencia GA7-220501096
+# CRUD de Usuarios - Evidencia GA7-220501096-AA2-EV01
 
 Este proyecto es una API REST desarrollada para la formación del SENA. Permite la gestión completa de usuarios (Crear, Leer, Actualizar y Eliminar) conectada a una base de datos PostgreSQL.
 
